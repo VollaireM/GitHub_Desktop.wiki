@@ -1,2 +1,2 @@
 # Github Desktop
-![github desktop](https://repository-images.githubusercontent.com/58559694/aeae5400-6102-11e9-980d-dc74185ed41d)
+![Atom](https://www.blogduwebdesign.com/wp-content/uploads/2019/05/bdw-editeur-de-code-6-780x430.jpg)
